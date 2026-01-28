@@ -20,4 +20,3 @@
 
 <p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rhanafi26&show_icons=true&locale=en&layout=compact" alt="rhanafi26" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rhanafi26&" alt="rhanafi26" /></p>
