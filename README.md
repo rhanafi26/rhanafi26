@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Hanafi</h1>
+<h1 align="center">Hi 😁, I'm Hanafi</h1>
 <h3 align="center">an Software Engineer Student</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rhanafi26&label=Profile%20views&color=0e75b6&style=flat" alt="rhanafi26" /> </p>
