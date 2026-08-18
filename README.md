@@ -3,9 +3,9 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rhanafi26&label=Profile%20views&color=0e75b6&style=flat" alt="rhanafi26" /> </p>
 
-- 📫 How to reach me **rizahanafi98@gmail.com**
+- How to reach me **rizahanafi98@gmail.com**
 
-- ⚡ Fun fact **I think I'm friendly, adaptable, and most importantly funny.**
+- Fun fact **I think I'm friendly, adaptable, and most importantly funny.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
